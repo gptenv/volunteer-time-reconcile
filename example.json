@@ -1,0 +1,43 @@
+{
+  "request": {
+    "logs": [
+      {
+        "id": "L1",
+        "volunteer": "V",
+        "start": 0,
+        "end": 60,
+        "approved": true
+      },
+      {
+        "id": "L2",
+        "volunteer": "V",
+        "start": 40,
+        "end": 80,
+        "approved": true
+      },
+      {
+        "id": "L3",
+        "volunteer": "V",
+        "start": 90,
+        "end": 100,
+        "approved": false
+      }
+    ]
+  },
+  "result": {
+    "volunteers": [
+      {
+        "volunteer": "V",
+        "credited_minutes": 80,
+        "overlap_minutes": 20,
+        "unapproved_minutes": 10
+      }
+    ],
+    "overlapping_logs": [
+      {
+        "id": "L2",
+        "minutes": 20
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "logs": {
+      "maxItems": 500,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "volunteer": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1000000000
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1000000000
+          },
+          "approved": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "volunteer",
+          "start",
+          "end",
+          "approved"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "logs"
+  ],
+  "additionalProperties": false
+}
